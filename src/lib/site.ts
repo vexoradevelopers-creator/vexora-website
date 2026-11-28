@@ -12,6 +12,31 @@ export const company = {
   hours: "Mon-Sat, 10:00-17:00 NPT",
 } as const;
 
+/** Leadership, shown on /about. Photos are background-removed cutouts in /public/team. */
+export const team = [
+  {
+    name: "CA Shailesh Dallakoti",
+    role: "Founder & Director",
+    credential: "FCA (ICAN, ICAI)",
+    photo: "/team/shailesh-dallakoti.webp",
+    width: 720,
+    height: 926,
+    /** Framing inside the circle, so both faces read at the same size. */
+    frame: { width: "100%", left: "0%", top: "6%" },
+    bio: "Founded Vexora to give businesses software they can trust, from a team that stays reachable after launch. Sets the company's direction and holds it to its word: scope, price and dates in writing before any money moves.",
+  },
+  {
+    name: "Aadarsha Khanal",
+    role: "Co-Founder, CEO & CTO",
+    credential: "Claude Architecture Certified",
+    photo: "/team/aadarsha-khanal.webp",
+    width: 720,
+    height: 859,
+    frame: { width: "116%", left: "-8%", top: "-4%" },
+    bio: "Runs the studio day to day and leads engineering. Owns how every product is designed and built, from the first architecture decision to the weekly build you click through and the handover at the end.",
+  },
+] as const;
+
 export const socials = [
   {
     label: "LinkedIn",
